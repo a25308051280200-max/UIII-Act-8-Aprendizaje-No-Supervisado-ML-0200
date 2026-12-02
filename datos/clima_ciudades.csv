@@ -1,0 +1,13 @@
+Ciudad_ID,Temp_Promedio_C,Lluvia_Anual_mm,Bioma
+CTY-001,34,80,Desierto
+CTY-002,36,110,Árido
+CTY-003,33,60,Desierto
+CTY-004,35,95,Estepa
+CTY-005,28,2400,Selva Tropical
+CTY-006,30,2800,Monzón
+CTY-007,27,2200,Selva Tropical
+CTY-008,29,2600,Bosque Húmedo
+CTY-009,8,650,Tundra / Frío
+CTY-010,10,720,Alpino
+CTY-011,6,600,Nórdico
+CTY-012,9,700,Tundra / Frío
